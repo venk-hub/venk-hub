@@ -70,19 +70,9 @@ SuperMark helps users inspect webpage elements and get AI-guided implementation 
   </a>
 </p>
 
-<p align="center">
-  <a href="https://www.youtube.com/watch?v=auICWWRzEoM">
-    <img src="https://img.youtube.com/vi/auICWWRzEoM/hqdefault.jpg" alt="SuperMark Demo" width="820" />
-  </a>
-</p>
-
-<p align="center">
-  <i>A quick look at SuperMark in action.</i>
-</p>
-
 ---
 
-## 🌌 Featured Product
+## 🌌 Closed Source
 
 ### Octopi
 

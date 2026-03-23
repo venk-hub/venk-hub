@@ -42,7 +42,7 @@ A few recurring themes in my world:
 
 ---
 
-## Open Source
+## Open Source Projects
 
 ### SuperMark
 
@@ -67,7 +67,7 @@ SuperMark helps users inspect webpage elements and get AI-guided implementation 
 
 ---
 
-## Closed Source
+## Closed Source Projects
 
 ### Octopi
 

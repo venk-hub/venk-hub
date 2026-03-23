@@ -1,8 +1,7 @@
-<h1 align="center">Hey, I’m Venky 👋</h1>
+<h1 align="center">Venkatesh Nanjundan</h1>
 
 <p align="center">
   <b>AI · Data · Analytics · Product Builder</b><br/>
-  Singapore 🇸🇬
 </p>
 
 <p align="center">
@@ -14,7 +13,6 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Location-Singapore-0A66C2?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Focus-AI%20%26%20Analytics-111827?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Building-Useful%20Products-059669?style=for-the-badge" />
 </p>
 
 <p align="center">
@@ -24,14 +22,11 @@
   <a href="https://www.linkedin.com/in/venkatesh-nanjundan">
     <img src="https://img.shields.io/badge/LinkedIn-Venkatesh%20Nanjundan-0A66C2?style=flat-square&logo=linkedin" />
   </a>
-  <a href="https://octopi.sg">
-    <img src="https://img.shields.io/badge/Website-octopi.sg-7C3AED?style=flat-square" />
-  </a>
 </p>
 
 ---
 
-## ✨ About me
+##  About me
 
 By day, I work on solving data, analytics, and implementation problems.  
 By default, I’m usually thinking about how to turn technical chaos into products people can actually use.
@@ -47,7 +42,7 @@ A few recurring themes in my world:
 
 ---
 
-## 🚀 Open Source
+## Open Source
 
 ### SuperMark
 
@@ -72,7 +67,7 @@ SuperMark helps users inspect webpage elements and get AI-guided implementation 
 
 ---
 
-## 🌌 Closed Source
+## Closed Source
 
 ### Octopi
 
@@ -94,7 +89,7 @@ It brings together:
 
 ---
 
-## 🧰 Tools, Platforms & AI Stack
+## Tools, Platforms & AI Stack
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-111827?style=for-the-badge&logo=python" />
@@ -120,7 +115,7 @@ It brings together:
 
 ---
 
-## 💭 In plain English
+## In plain English
 
 I like building products that sit in the sweet spot between:
 
@@ -131,20 +126,6 @@ I like building products that sit in the sweet spot between:
 If it helps people work smarter, understand data better, or spend less time fighting messy systems, I’m probably interested.
 
 ---
-
-## 🌍 Find me here
-
-<p align="center">
-  <a href="https://github.com/venk-hub">
-    <img src="https://img.shields.io/badge/GitHub-venk--hub-181717?style=for-the-badge&logo=github" />
-  </a>
-  <a href="https://www.linkedin.com/in/venkatesh-nanjundan">
-    <img src="https://img.shields.io/badge/LinkedIn-Venkatesh%20Nanjundan-0A66C2?style=for-the-badge&logo=linkedin" />
-  </a>
-  <a href="https://octopi.sg">
-    <img src="https://img.shields.io/badge/Website-Octopi-7C3AED?style=for-the-badge" />
-  </a>
-</p>
 
 ---
 

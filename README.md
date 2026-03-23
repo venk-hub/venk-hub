@@ -1,7 +1,7 @@
 <h1 align="center">Venkatesh Nanjundan</h1>
 
 <p align="center">
-  <b>AI · Data · Analytics · Product Builder</b><br/>
+  <b>AI · Data · Analytics</b><br/>
 </p>
 
 <p align="center">

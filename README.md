@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Location-Singapore-0A66C2?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Location-London-0A66C2?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Focus-AI%20%26%20Analytics-111827?style=for-the-badge" />
 </p>
 

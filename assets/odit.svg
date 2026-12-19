@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 214" width="880" role="img" aria-label="Odit, open source, Python. An AI agent for website tracking audits: crawls the site in a real browser, captures every network request, detects vendors, flags consent and privacy risks, and writes the full audit report on your own machine.">
+<title>Odit, open source, Python. An AI agent for website tracking audits: crawls the site in a real browser, captures every network request, detects vendors, flags consent and privacy risks, and writes the full audit report on your own machine.</title>
+<style>text { font-family: "SF Mono", "JetBrains Mono", "Cascadia Code", Menlo, Consolas, "DejaVu Sans Mono", monospace; }</style>
+<clipPath id="win"><rect x="1" y="1" width="878" height="212" rx="10"/></clipPath>
+<g clip-path="url(#win)">
+<rect x="1" y="1" width="878" height="212" fill="#05070a"/>
+<rect x="1" y="1" width="318" height="212" fill="#07090d"/><line x1="319" y1="1" x2="319" y2="214" stroke="#1c2733"/>
+<rect x="22" y="26" width="276" height="162" rx="6" fill="#05070a" stroke="#243140"/>
+<rect x="23" y="27" width="274" height="18" rx="5" fill="#0d1219"/>
+<circle cx="34" cy="36" r="3" fill="#ff5f57"/>
+<circle cx="45" cy="36" r="3" fill="#febc2e"/>
+<circle cx="56" cy="36" r="3" fill="#28c840"/>
+<rect x="76" y="31" width="150" height="10" rx="5" fill="#1c2733"/>
+<rect x="36" y="56" width="110" height="10" rx="3" fill="#1c2733"/>
+<rect x="36" y="74" width="248" height="34" rx="3" fill="#1c2733"/>
+<rect x="36" y="116" width="76" height="26" rx="3" fill="#1c2733"/>
+<rect x="122" y="116" width="76" height="26" rx="3" fill="#1c2733"/>
+<rect x="208" y="116" width="76" height="26" rx="3" fill="#1c2733"/>
+<rect x="36" y="152" width="170" height="8" rx="3" fill="#1c2733"/>
+<rect x="36" y="166" width="120" height="8" rx="3" fill="#1c2733"/>
+<g opacity="1"><animate attributeName="opacity" values="0;0;1;1;0" dur="8s" begin="0s" repeatCount="indefinite" keyTimes="0;0.126;0.146;0.92;1" calcMode="discrete"/><circle cx="60" cy="91" r="5" fill="none" stroke="#00ff9c" stroke-width="1.5"><animate attributeName="r" values="4;8;4" dur="1.6s" begin="0s" repeatCount="indefinite"/></circle><circle cx="60" cy="91" r="2.5" fill="#00ff9c"/><text x="69" y="94.5" font-size="9" fill="#00ff9c" font-weight="700">analytics</text></g>
+<g opacity="1"><animate attributeName="opacity" values="0;0;1;1;0" dur="8s" begin="0s" repeatCount="indefinite" keyTimes="0;0.277;0.297;0.92;1" calcMode="discrete"/><circle cx="136" cy="129" r="5" fill="none" stroke="#ffb02e" stroke-width="1.5"><animate attributeName="r" values="4;8;4" dur="1.6s" begin="0s" repeatCount="indefinite"/></circle><circle cx="136" cy="129" r="2.5" fill="#ffb02e"/><text x="145" y="132.5" font-size="9" fill="#ffb02e" font-weight="700">ads pixel</text></g>
+<g opacity="1"><animate attributeName="opacity" values="0;0;1;1;0" dur="8s" begin="0s" repeatCount="indefinite" keyTimes="0;0.433;0.453;0.92;1" calcMode="discrete"/><circle cx="214" cy="129" r="5" fill="none" stroke="#00e5ff" stroke-width="1.5"><animate attributeName="r" values="4;8;4" dur="1.6s" begin="0s" repeatCount="indefinite"/></circle><circle cx="214" cy="129" r="2.5" fill="#00e5ff"/><text x="223" y="132.5" font-size="9" fill="#00e5ff" font-weight="700">tag manager</text></g>
+<g opacity="1"><animate attributeName="opacity" values="0;0;1;1;0" dur="8s" begin="0s" repeatCount="indefinite" keyTimes="0;0.245;0.265;0.92;1" calcMode="discrete"/><circle cx="120" cy="61" r="5" fill="none" stroke="#ff5370" stroke-width="1.5"><animate attributeName="r" values="4;8;4" dur="1.6s" begin="0s" repeatCount="indefinite"/></circle><circle cx="120" cy="61" r="2.5" fill="#ff5370"/><text x="129" y="64.5" font-size="9" fill="#ff5370" font-weight="700">consent</text></g>
+<g opacity="1"><animate attributeName="opacity" values="0;0;1;1;0" dur="8s" begin="0s" repeatCount="indefinite" keyTimes="0;0.397;0.417;0.92;1" calcMode="discrete"/><circle cx="196" cy="91" r="5" fill="none" stroke="#c792ea" stroke-width="1.5"><animate attributeName="r" values="4;8;4" dur="1.6s" begin="0s" repeatCount="indefinite"/></circle><circle cx="196" cy="91" r="2.5" fill="#c792ea"/><text x="205" y="94.5" font-size="9" fill="#c792ea" font-weight="700">session replay</text></g>
+<rect x="22" y="46" width="2" height="142" fill="#00ff9c" opacity="0.9"><animate attributeName="x" values="22;296;296;22" dur="8s" begin="0s" repeatCount="indefinite" keyTimes="0;0.6;0.92;1"/><animate attributeName="opacity" values="0.9;0.9;0;0" dur="8s" begin="0s" repeatCount="indefinite" keyTimes="0;0.6;0.62;1"/></rect>
+<rect x="-18" y="46" width="42" height="142" fill="#00ff9c" opacity="0.07"><animate attributeName="x" values="-18;256;256;-18" dur="8s" begin="0s" repeatCount="indefinite" keyTimes="0;0.6;0.92;1"/><animate attributeName="opacity" values="0.07;0.07;0;0" dur="8s" begin="0s" repeatCount="indefinite" keyTimes="0;0.6;0.62;1"/></rect>
+<rect x="344" y="24" width="3" height="12" fill="#00e5ff"/><text x="356" y="34" font-size="11" fill="#5b6878" font-weight="700" letter-spacing="2">OPEN SOURCE · PYTHON</text>
+<text x="344" y="70" font-size="26" fill="#ffffff" font-weight="700">Odit</text>
+<text x="344" y="96" font-size="13" fill="#00e5ff">An AI agent for website tracking audits.</text>
+<path d="M 346 120 l 4 4 l 7 -8" fill="none" stroke="#00e5ff" stroke-width="1.6"/>
+<text x="366" y="124" font-size="12" fill="#c5d1de">crawls the site in a real browser</text>
+<path d="M 346 141 l 4 4 l 7 -8" fill="none" stroke="#00e5ff" stroke-width="1.6"/>
+<text x="366" y="145" font-size="12" fill="#c5d1de">captures every network request</text>
+<path d="M 346 162 l 4 4 l 7 -8" fill="none" stroke="#00e5ff" stroke-width="1.6"/>
+<text x="366" y="166" font-size="12" fill="#c5d1de">detects vendors, flags consent and privacy risks</text>
+<path d="M 346 183 l 4 4 l 7 -8" fill="none" stroke="#00e5ff" stroke-width="1.6"/>
+<text x="366" y="187" font-size="12" fill="#c5d1de">writes the full audit report, on your own machine</text>
+<text x="852" y="34" font-size="11" fill="#5b6878" text-anchor="end">github.com/venk-hub/Odit  →</text>
+</g>
+<rect x="1" y="1" width="878" height="212" rx="10" fill="none" stroke="#1c2733"/>
+</svg>

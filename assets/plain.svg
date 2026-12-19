@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 326" width="880" role="img" aria-label="In plain English. I like building products that sit in the sweet spot between technical depth, business value and real-world usefulness. If it helps people work smarter, understand their data better, or spend less time fighting messy systems, I'm probably interested.">
+<title>In plain English. I like building products that sit in the sweet spot between technical depth, business value and real-world usefulness. If it helps people work smarter, understand their data better, or spend less time fighting messy systems, I'm probably interested.</title>
+<style>text { font-family: "SF Mono", "JetBrains Mono", "Cascadia Code", Menlo, Consolas, "DejaVu Sans Mono", monospace; }</style>
+<clipPath id="win"><rect x="1" y="1" width="878" height="324" rx="10"/></clipPath>
+<g clip-path="url(#win)">
+<rect x="1" y="1" width="878" height="324" fill="#05070a"/>
+<rect x="28" y="20" width="3" height="12" fill="#00ff9c"/><text x="40" y="30" font-size="11" fill="#5b6878" font-weight="700" letter-spacing="2">IN PLAIN ENGLISH</text>
+<circle cx="190" cy="132" r="78" fill="#00ff9c" fill-opacity="0.10" stroke="#00ff9c" stroke-width="1.6"><animate attributeName="cx" values="190;190;190" dur="5s" begin="0s" repeatCount="indefinite"/><animate attributeName="cy" values="132;127;132" dur="5s" begin="0s" repeatCount="indefinite"/></circle>
+<text x="190" y="86" font-size="11" fill="#00ff9c" font-weight="700" text-anchor="middle">technical</text>
+<text x="190" y="100" font-size="11" fill="#00ff9c" font-weight="700" text-anchor="middle">depth</text>
+<circle cx="136" cy="218" r="78" fill="#00e5ff" fill-opacity="0.10" stroke="#00e5ff" stroke-width="1.6"><animate attributeName="cx" values="136;131;136" dur="6s" begin="0s" repeatCount="indefinite"/><animate attributeName="cy" values="218;222;218" dur="6s" begin="0s" repeatCount="indefinite"/></circle>
+<text x="104" y="242" font-size="11" fill="#00e5ff" font-weight="700" text-anchor="middle">business</text>
+<text x="104" y="256" font-size="11" fill="#00e5ff" font-weight="700" text-anchor="middle">value</text>
+<circle cx="244" cy="218" r="78" fill="#c792ea" fill-opacity="0.10" stroke="#c792ea" stroke-width="1.6"><animate attributeName="cx" values="244;249;244" dur="7s" begin="0s" repeatCount="indefinite"/><animate attributeName="cy" values="218;222;218" dur="7s" begin="0s" repeatCount="indefinite"/></circle>
+<text x="276" y="242" font-size="11" fill="#c792ea" font-weight="700" text-anchor="middle">real-world</text>
+<text x="276" y="256" font-size="11" fill="#c792ea" font-weight="700" text-anchor="middle">usefulness</text>
+<circle cx="190" cy="186" r="10" fill="#ffffff"><animate attributeName="r" values="8;13;8" dur="2.6s" begin="0s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;0.75;1" dur="2.6s" begin="0s" repeatCount="indefinite"/></circle>
+<circle cx="190" cy="186" r="12" fill="none" stroke="#ffffff" stroke-width="1.2"><animate attributeName="r" values="12;34" dur="2.6s" begin="0s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.7;0" dur="2.6s" begin="0s" repeatCount="indefinite"/></circle>
+<text x="420" y="96" font-size="16" fill="#ffffff" font-weight="700">I like building products that sit</text>
+<text x="420" y="120" font-size="16" fill="#ffffff" font-weight="700">in the sweet spot between the three.</text>
+<text x="420" y="164" font-size="13" fill="#c5d1de">If it helps people work smarter,</text>
+<text x="420" y="186" font-size="13" fill="#c5d1de">understand their data better,</text>
+<text x="420" y="208" font-size="13" fill="#c5d1de">or spend less time fighting messy systems,</text>
+<text x="420" y="236" font-size="13" fill="#00ff9c" font-weight="700">I'm probably interested.</text>
+<line x1="420" y1="136" x2="480" y2="136" stroke="#00ff9c" stroke-width="2"/>
+</g>
+<rect x="1" y="1" width="878" height="324" rx="10" fill="none" stroke="#1c2733"/>
+</svg>

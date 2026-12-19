@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 214" width="880" role="img" aria-label="SuperMark, open source Chrome DevTools extension. AI guidance for analytics implementation: inspect any element, get stable selectors and trigger ideas, detect the tag manager in use, with guidance for GTM, Tealium and Adobe Launch.">
+<title>SuperMark, open source Chrome DevTools extension. AI guidance for analytics implementation: inspect any element, get stable selectors and trigger ideas, detect the tag manager in use, with guidance for GTM, Tealium and Adobe Launch.</title>
+<style>text { font-family: "SF Mono", "JetBrains Mono", "Cascadia Code", Menlo, Consolas, "DejaVu Sans Mono", monospace; }</style>
+<clipPath id="win"><rect x="1" y="1" width="878" height="212" rx="10"/></clipPath>
+<g clip-path="url(#win)">
+<rect x="1" y="1" width="878" height="212" fill="#05070a"/>
+<rect x="1" y="1" width="318" height="212" fill="#07090d"/><line x1="319" y1="1" x2="319" y2="214" stroke="#1c2733"/>
+<rect x="22" y="26" width="276" height="162" rx="6" fill="#05070a" stroke="#243140"/>
+<rect x="38" y="42" width="96" height="16" rx="3" fill="#1c2733"/>
+<rect x="186" y="42" width="96" height="16" rx="3" fill="#1c2733"/>
+<rect x="38" y="70" width="244" height="44" rx="3" fill="#1c2733"/>
+<rect x="38" y="126" width="112" height="22" rx="3" fill="#1c2733"/>
+<rect x="170" y="126" width="112" height="22" rx="3" fill="#1c2733"/>
+<rect x="167" y="123" width="118" height="28" rx="4" fill="#c792ea" fill-opacity="0.14" stroke="#c792ea" stroke-width="1.6" stroke-dasharray="5 3"><animate attributeName="x" values="167;167;183;183;35;35;167" dur="9s" begin="0s" repeatCount="indefinite" keyTimes="0;0.30;0.33;0.63;0.66;0.97;1"/><animate attributeName="y" values="123;123;39;39;67;67;123" dur="9s" begin="0s" repeatCount="indefinite" keyTimes="0;0.30;0.33;0.63;0.66;0.97;1"/><animate attributeName="width" values="118;118;102;102;250;250;118" dur="9s" begin="0s" repeatCount="indefinite" keyTimes="0;0.30;0.33;0.63;0.66;0.97;1"/><animate attributeName="height" values="28;28;22;22;50;50;28" dur="9s" begin="0s" repeatCount="indefinite" keyTimes="0;0.30;0.33;0.63;0.66;0.97;1"/><animate attributeName="stroke-dashoffset" values="0;-16" dur="0.8s" begin="0s" repeatCount="indefinite"/></rect>
+<rect x="38" y="158" width="244" height="20" rx="4" fill="#0d1219" stroke="#243140"/>
+<text x="46" y="172" font-size="12" fill="#c792ea" font-weight="700">›</text>
+<clipPath id="sm0"><rect x="56" y="161" height="21" width="107.8"><animate attributeName="width" dur="9s" repeatCount="indefinite" calcMode="discrete" values="0;0.0;6.7;13.3;20.0;26.6;33.2;39.9;46.6;53.2;59.9;66.5;73.2;79.8;86.5;93.1;107.8;0;0" keyTimes="0;0.0556;0.0622;0.0689;0.0756;0.0822;0.0889;0.0956;0.1022;0.1089;0.1156;0.1222;0.1289;0.1356;0.1422;0.1489;0.1556;0.3222;1"/></rect></clipPath><text x="58" y="172" font-size="11" fill="#ffffff" clip-path="url(#sm0)">button#checkout</text>
+<clipPath id="sm1"><rect x="56" y="161" height="21" width="101.1"><animate attributeName="width" dur="9s" repeatCount="indefinite" calcMode="discrete" values="0;0.0;6.7;13.3;20.0;26.6;33.2;39.9;46.6;53.2;59.9;66.5;73.2;79.8;86.5;101.1;0;0" keyTimes="0;0.3889;0.3956;0.4022;0.4089;0.4156;0.4222;0.4289;0.4356;0.4422;0.4489;0.4556;0.4622;0.4689;0.4756;0.4822;0.6556;1"/></rect></clipPath><text x="58" y="172" font-size="11" fill="#ffffff" clip-path="url(#sm1)">nav .menu-item</text>
+<clipPath id="sm2"><rect x="56" y="161" height="21" width="134.4"><animate attributeName="width" dur="9s" repeatCount="indefinite" calcMode="discrete" values="0;0.0;6.7;13.3;20.0;26.6;33.2;39.9;46.6;53.2;59.9;66.5;73.2;79.8;86.5;93.1;99.8;106.4;113.1;119.7;134.4;0;0" keyTimes="0;0.7222;0.7289;0.7356;0.7422;0.7489;0.7556;0.7622;0.7689;0.7756;0.7822;0.7889;0.7956;0.8022;0.8089;0.8156;0.8222;0.8289;0.8356;0.8422;0.8489;0.9889;1"/></rect></clipPath><text x="58" y="172" font-size="11" fill="#ffffff" clip-path="url(#sm2)">section.hero-banner</text>
+<rect x="344" y="24" width="3" height="12" fill="#c792ea"/><text x="356" y="34" font-size="11" fill="#5b6878" font-weight="700" letter-spacing="2">OPEN SOURCE · CHROME DEVTOOLS</text>
+<text x="344" y="70" font-size="26" fill="#ffffff" font-weight="700">SuperMark</text>
+<text x="344" y="96" font-size="13" fill="#c792ea">AI guidance for analytics implementation.</text>
+<path d="M 346 120 l 4 4 l 7 -8" fill="none" stroke="#c792ea" stroke-width="1.6"/>
+<text x="366" y="124" font-size="12" fill="#c5d1de">inspect any element on the page</text>
+<path d="M 346 141 l 4 4 l 7 -8" fill="none" stroke="#c792ea" stroke-width="1.6"/>
+<text x="366" y="145" font-size="12" fill="#c5d1de">stable selectors and trigger ideas</text>
+<path d="M 346 162 l 4 4 l 7 -8" fill="none" stroke="#c792ea" stroke-width="1.6"/>
+<text x="366" y="166" font-size="12" fill="#c5d1de">detects the tag manager in use</text>
+<path d="M 346 183 l 4 4 l 7 -8" fill="none" stroke="#c792ea" stroke-width="1.6"/>
+<text x="366" y="187" font-size="12" fill="#c5d1de">guidance for GTM, Tealium and Adobe Launch</text>
+<text x="852" y="34" font-size="11" fill="#5b6878" text-anchor="end">github.com/venk-hub/SuperMark  →</text>
+</g>
+<rect x="1" y="1" width="878" height="212" rx="10" fill="none" stroke="#1c2733"/>
+</svg>

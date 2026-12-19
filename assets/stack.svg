@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 254" width="880" role="img" aria-label="Tools, platforms and AI stack. Languages: Python, SQL, TypeScript, JavaScript. Build: React, Node.js, Flask, Docker. Cloud: Azure, AWS, GCP. AI: OpenAI, Claude, Codex, LangChain, LangGraph. Data: Airbyte, Analytics, CDP.">
+<title>Tools, platforms and AI stack. Languages: Python, SQL, TypeScript, JavaScript. Build: React, Node.js, Flask, Docker. Cloud: Azure, AWS, GCP. AI: OpenAI, Claude, Codex, LangChain, LangGraph. Data: Airbyte, Analytics, CDP.</title>
+<style>text { font-family: "SF Mono", "JetBrains Mono", "Cascadia Code", Menlo, Consolas, "DejaVu Sans Mono", monospace; }</style>
+<clipPath id="win"><rect x="1" y="1" width="878" height="252" rx="10"/></clipPath>
+<g clip-path="url(#win)">
+<rect x="1" y="1" width="878" height="252" fill="#05070a"/>
+<rect x="28" y="20" width="3" height="12" fill="#00ff9c"/><text x="40" y="30" font-size="11" fill="#5b6878" font-weight="700" letter-spacing="2">TOOLS, PLATFORMS AND AI STACK</text>
+<text x="28" y="67" font-size="11" fill="#5b6878">languages</text>
+<rect x="126" y="49" width="73" height="28" rx="6" fill="#07090d" stroke="#243140"><animate attributeName="stroke" values="#243140;#243140;#00ff9c;#243140;#243140" dur="8.08s" begin="0s" repeatCount="indefinite" keyTimes="0;0.000;0.050;0.200;1"/><animate attributeName="fill" values="#07090d;#07090d;#0d1219;#07090d;#07090d" dur="8.08s" begin="0s" repeatCount="indefinite" keyTimes="0;0.000;0.050;0.200;1"/></rect>
+<circle cx="138" cy="63" r="3" fill="#00ff9c"/>
+<text x="147" y="67.5" font-size="13" fill="#c5d1de">Python</text>
+<rect x="209" y="49" width="50" height="28" rx="6" fill="#07090d" stroke="#243140"><animate attributeName="stroke" values="#243140;#243140;#00ff9c;#243140;#243140" dur="8.08s" begin="0s" repeatCount="indefinite" keyTimes="0;0.040;0.090;0.240;1"/><animate attributeName="fill" values="#07090d;#07090d;#0d1219;#07090d;#07090d" dur="8.08s" begin="0s" repeatCount="indefinite" keyTimes="0;0.040;0.090;0.240;1"/></rect>
+<circle cx="221" cy="63" r="3" fill="#00ff9c"/>
+<text x="230" y="67.5" font-size="13" fill="#c5d1de">SQL</text>
+<rect x="269" y="49" width="104" height="28" rx="6" fill="#07090d" stroke="#243140"><animate attributeName="stroke" values="#243140;#243140;#00ff9c;#243140;#243140" dur="8.08s" begin="0s" repeatCount="indefinite" keyTimes="0;0.079;0.129;0.279;1"/><animate attributeName="fill" values="#07090d;#07090d;#0d1219;#07090d;#07090d" dur="8.08s" begin="0s" repeatCount="indefinite" keyTimes="0;0.079;0.129;0.279;1"/></rect>
+<circle cx="281" cy="63" r="3" fill="#00ff9c"/>
+<text x="290" y="67.5" font-size="13" fill="#c5d1de">TypeScript</text>
+<rect x="383" y="49" width="104" height="28" rx="6" fill="#07090d" stroke="#243140"><animate attributeName="stroke" values="#243140;#243140;#00ff9c;#243140;#243140" dur="8.08s" begin="0s" repeatCount="indefinite" keyTimes="0;0.119;0.169;0.319;1"/><animate attributeName="fill" values="#07090d;#07090d;#0d1219;#07090d;#07090d" dur="8.08s" begin="0s" repeatCount="indefinite" keyTimes="0;0.119;0.169;0.319;1"/></rect>
+<circle cx="395" cy="63" r="3" fill="#00ff9c"/>
+<text x="404" y="67.5" font-size="13" fill="#c5d1de">JavaScript</text>
+<text x="28" y="107" font-size="11" fill="#5b6878">build</text>
+<rect x="126" y="89" width="65" height="28" rx="6" fill="#07090d" stroke="#243140"><animate attributeName="stroke" values="#243140;#243140;#00e5ff;#243140;#243140" dur="8.08s" begin="0s" repeatCount="indefinite" keyTimes="0;0.158;0.208;0.358;1"/><animate attributeName="fill" values="#07090d;#07090d;#0d1219;#07090d;#07090d" dur="8.08s" begin="0s" repeatCount="indefinite" keyTimes="0;0.158;0.208;0.358;1"/></rect>
+<circle cx="138" cy="103" r="3" fill="#00e5ff"/>
+<text x="147" y="107.5" font-size="13" fill="#c5d1de">React</text>
+<rect x="201" y="89" width="81" height="28" rx="6" fill="#07090d" stroke="#243140"><animate attributeName="stroke" values="#243140;#243140;#00e5ff;#243140;#243140" dur="8.08s" begin="0s" repeatCount="indefinite" keyTimes="0;0.198;0.248;0.398;1"/><animate attributeName="fill" values="#07090d;#07090d;#0d1219;#07090d;#07090d" dur="8.08s" begin="0s" repeatCount="indefinite" keyTimes="0;0.198;0.248;0.398;1"/></rect>
+<circle cx="213" cy="103" r="3" fill="#00e5ff"/>
+<text x="222" y="107.5" font-size="13" fill="#c5d1de">Node.js</text>
+<rect x="292" y="89" width="65" height="28" rx="6" fill="#07090d" stroke="#243140"><animate attributeName="stroke" values="#243140;#243140;#00e5ff;#243140;#243140" dur="8.08s" begin="0s" repeatCount="indefinite" keyTimes="0;0.238;0.288;0.438;1"/><animate attributeName="fill" values="#07090d;#07090d;#0d1219;#07090d;#07090d" dur="8.08s" begin="0s" repeatCount="indefinite" keyTimes="0;0.238;0.288;0.438;1"/></rect>
+<circle cx="304" cy="103" r="3" fill="#00e5ff"/>
+<text x="313" y="107.5" font-size="13" fill="#c5d1de">Flask</text>
+<rect x="367" y="89" width="73" height="28" rx="6" fill="#07090d" stroke="#243140"><animate attributeName="stroke" values="#243140;#243140;#00e5ff;#243140;#243140" dur="8.08s" begin="0s" repeatCount="indefinite" keyTimes="0;0.277;0.327;0.477;1"/><animate attributeName="fill" values="#07090d;#07090d;#0d1219;#07090d;#07090d" dur="8.08s" begin="0s" repeatCount="indefinite" keyTimes="0;0.277;0.327;0.477;1"/></rect>
+<circle cx="379" cy="103" r="3" fill="#00e5ff"/>
+<text x="388" y="107.5" font-size="13" fill="#c5d1de">Docker</text>
+<text x="28" y="147" font-size="11" fill="#5b6878">cloud</text>
+<rect x="126" y="129" width="65" height="28" rx="6" fill="#07090d" stroke="#243140"><animate attributeName="stroke" values="#243140;#243140;#ffb02e;#243140;#243140" dur="8.08s" begin="0s" repeatCount="indefinite" keyTimes="0;0.317;0.367;0.517;1"/><animate attributeName="fill" values="#07090d;#07090d;#0d1219;#07090d;#07090d" dur="8.08s" begin="0s" repeatCount="indefinite" keyTimes="0;0.317;0.367;0.517;1"/></rect>
+<circle cx="138" cy="143" r="3" fill="#ffb02e"/>
+<text x="147" y="147.5" font-size="13" fill="#c5d1de">Azure</text>
+<rect x="201" y="129" width="50" height="28" rx="6" fill="#07090d" stroke="#243140"><animate attributeName="stroke" values="#243140;#243140;#ffb02e;#243140;#243140" dur="8.08s" begin="0s" repeatCount="indefinite" keyTimes="0;0.356;0.406;0.556;1"/><animate attributeName="fill" values="#07090d;#07090d;#0d1219;#07090d;#07090d" dur="8.08s" begin="0s" repeatCount="indefinite" keyTimes="0;0.356;0.406;0.556;1"/></rect>
+<circle cx="213" cy="143" r="3" fill="#ffb02e"/>
+<text x="222" y="147.5" font-size="13" fill="#c5d1de">AWS</text>
+<rect x="261" y="129" width="50" height="28" rx="6" fill="#07090d" stroke="#243140"><animate attributeName="stroke" values="#243140;#243140;#ffb02e;#243140;#243140" dur="8.08s" begin="0s" repeatCount="indefinite" keyTimes="0;0.396;0.446;0.596;1"/><animate attributeName="fill" values="#07090d;#07090d;#0d1219;#07090d;#07090d" dur="8.08s" begin="0s" repeatCount="indefinite" keyTimes="0;0.396;0.446;0.596;1"/></rect>
+<circle cx="273" cy="143" r="3" fill="#ffb02e"/>
+<text x="282" y="147.5" font-size="13" fill="#c5d1de">GCP</text>
+<text x="28" y="187" font-size="11" fill="#5b6878">ai</text>
+<rect x="126" y="169" width="73" height="28" rx="6" fill="#07090d" stroke="#243140"><animate attributeName="stroke" values="#243140;#243140;#c792ea;#243140;#243140" dur="8.08s" begin="0s" repeatCount="indefinite" keyTimes="0;0.436;0.486;0.636;1"/><animate attributeName="fill" values="#07090d;#07090d;#0d1219;#07090d;#07090d" dur="8.08s" begin="0s" repeatCount="indefinite" keyTimes="0;0.436;0.486;0.636;1"/></rect>
+<circle cx="138" cy="183" r="3" fill="#c792ea"/>
+<text x="147" y="187.5" font-size="13" fill="#c5d1de">OpenAI</text>
+<rect x="209" y="169" width="73" height="28" rx="6" fill="#07090d" stroke="#243140"><animate attributeName="stroke" values="#243140;#243140;#c792ea;#243140;#243140" dur="8.08s" begin="0s" repeatCount="indefinite" keyTimes="0;0.475;0.525;0.675;1"/><animate attributeName="fill" values="#07090d;#07090d;#0d1219;#07090d;#07090d" dur="8.08s" begin="0s" repeatCount="indefinite" keyTimes="0;0.475;0.525;0.675;1"/></rect>
+<circle cx="221" cy="183" r="3" fill="#c792ea"/>
+<text x="230" y="187.5" font-size="13" fill="#c5d1de">Claude</text>
+<rect x="292" y="169" width="65" height="28" rx="6" fill="#07090d" stroke="#243140"><animate attributeName="stroke" values="#243140;#243140;#c792ea;#243140;#243140" dur="8.08s" begin="0s" repeatCount="indefinite" keyTimes="0;0.515;0.565;0.715;1"/><animate attributeName="fill" values="#07090d;#07090d;#0d1219;#07090d;#07090d" dur="8.08s" begin="0s" repeatCount="indefinite" keyTimes="0;0.515;0.565;0.715;1"/></rect>
+<circle cx="304" cy="183" r="3" fill="#c792ea"/>
+<text x="313" y="187.5" font-size="13" fill="#c5d1de">Codex</text>
+<rect x="367" y="169" width="97" height="28" rx="6" fill="#07090d" stroke="#243140"><animate attributeName="stroke" values="#243140;#243140;#c792ea;#243140;#243140" dur="8.08s" begin="0s" repeatCount="indefinite" keyTimes="0;0.554;0.604;0.754;1"/><animate attributeName="fill" values="#07090d;#07090d;#0d1219;#07090d;#07090d" dur="8.08s" begin="0s" repeatCount="indefinite" keyTimes="0;0.554;0.604;0.754;1"/></rect>
+<circle cx="379" cy="183" r="3" fill="#c792ea"/>
+<text x="388" y="187.5" font-size="13" fill="#c5d1de">LangChain</text>
+<rect x="474" y="169" width="97" height="28" rx="6" fill="#07090d" stroke="#243140"><animate attributeName="stroke" values="#243140;#243140;#c792ea;#243140;#243140" dur="8.08s" begin="0s" repeatCount="indefinite" keyTimes="0;0.594;0.644;0.794;1"/><animate attributeName="fill" values="#07090d;#07090d;#0d1219;#07090d;#07090d" dur="8.08s" begin="0s" repeatCount="indefinite" keyTimes="0;0.594;0.644;0.794;1"/></rect>
+<circle cx="486" cy="183" r="3" fill="#c792ea"/>
+<text x="495" y="187.5" font-size="13" fill="#c5d1de">LangGraph</text>
+<text x="28" y="227" font-size="11" fill="#5b6878">data</text>
+<rect x="126" y="209" width="81" height="28" rx="6" fill="#07090d" stroke="#243140"><animate attributeName="stroke" values="#243140;#243140;#00ff9c;#243140;#243140" dur="8.08s" begin="0s" repeatCount="indefinite" keyTimes="0;0.634;0.684;0.834;1"/><animate attributeName="fill" values="#07090d;#07090d;#0d1219;#07090d;#07090d" dur="8.08s" begin="0s" repeatCount="indefinite" keyTimes="0;0.634;0.684;0.834;1"/></rect>
+<circle cx="138" cy="223" r="3" fill="#00ff9c"/>
+<text x="147" y="227.5" font-size="13" fill="#c5d1de">Airbyte</text>
+<rect x="217" y="209" width="97" height="28" rx="6" fill="#07090d" stroke="#243140"><animate attributeName="stroke" values="#243140;#243140;#00ff9c;#243140;#243140" dur="8.08s" begin="0s" repeatCount="indefinite" keyTimes="0;0.673;0.723;0.873;1"/><animate attributeName="fill" values="#07090d;#07090d;#0d1219;#07090d;#07090d" dur="8.08s" begin="0s" repeatCount="indefinite" keyTimes="0;0.673;0.723;0.873;1"/></rect>
+<circle cx="229" cy="223" r="3" fill="#00ff9c"/>
+<text x="238" y="227.5" font-size="13" fill="#c5d1de">Analytics</text>
+<rect x="324" y="209" width="50" height="28" rx="6" fill="#07090d" stroke="#243140"><animate attributeName="stroke" values="#243140;#243140;#00ff9c;#243140;#243140" dur="8.08s" begin="0s" repeatCount="indefinite" keyTimes="0;0.713;0.763;0.913;1"/><animate attributeName="fill" values="#07090d;#07090d;#0d1219;#07090d;#07090d" dur="8.08s" begin="0s" repeatCount="indefinite" keyTimes="0;0.713;0.763;0.913;1"/></rect>
+<circle cx="336" cy="223" r="3" fill="#00ff9c"/>
+<text x="345" y="227.5" font-size="13" fill="#c5d1de">CDP</text>
+</g>
+<rect x="1" y="1" width="878" height="252" rx="10" fill="none" stroke="#1c2733"/>
+</svg>

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 214" width="880" role="img" aria-label="Octopi, a closed source platform. AI-powered data and analytics for teams: connects data sources in one place, analytics, AI-assisted querying in plain language, and decision support.">
+<title>Octopi, a closed source platform. AI-powered data and analytics for teams: connects data sources in one place, analytics, AI-assisted querying in plain language, and decision support.</title>
+<style>text { font-family: "SF Mono", "JetBrains Mono", "Cascadia Code", Menlo, Consolas, "DejaVu Sans Mono", monospace; }</style>
+<clipPath id="win"><rect x="1" y="1" width="878" height="212" rx="10"/></clipPath>
+<g clip-path="url(#win)">
+<rect x="1" y="1" width="878" height="212" fill="#05070a"/>
+<rect x="1" y="1" width="318" height="212" fill="#07090d"/><line x1="319" y1="1" x2="319" y2="214" stroke="#1c2733"/>
+<path id="oc0" d="M 269 139 Q 224 101 160 108" fill="none" stroke="#243140" stroke-width="2.2" stroke-linecap="round"><animate attributeName="d" values="M 269 139 Q 224 101 160 108;M 269 139 Q 220 109 160 108;M 269 139 Q 224 101 160 108" dur="3.0s" begin="0s" repeatCount="indefinite"/></path>
+<circle r="3" fill="#c792ea"><animateMotion dur="2.6s" begin="0.00s" repeatCount="indefinite"><mpath href="#oc0"/></animateMotion></circle>
+<circle cx="269" cy="139" r="4" fill="#05070a" stroke="#c792ea" stroke-width="1.5"/>
+<text x="278" y="142" font-size="9" fill="#5b6878" text-anchor="start">CRM</text>
+<path id="oc1" d="M 205 182 Q 160 154 160 108" fill="none" stroke="#243140" stroke-width="2.2" stroke-linecap="round"><animate attributeName="d" values="M 205 182 Q 160 154 160 108;M 205 182 Q 152 157 160 108;M 205 182 Q 160 154 160 108" dur="3.25s" begin="0s" repeatCount="indefinite"/></path>
+<circle r="3" fill="#00e5ff"><animateMotion dur="2.6s" begin="0.33s" repeatCount="indefinite"><mpath href="#oc1"/></animateMotion></circle>
+<circle cx="205" cy="182" r="4" fill="#05070a" stroke="#c792ea" stroke-width="1.5"/>
+<text x="214" y="185" font-size="9" fill="#5b6878" text-anchor="start">web</text>
+<path id="oc2" d="M 115 182 Q 160 154 160 108" fill="none" stroke="#243140" stroke-width="2.2" stroke-linecap="round"><animate attributeName="d" values="M 115 182 Q 160 154 160 108;M 115 182 Q 151 150 160 108;M 115 182 Q 160 154 160 108" dur="3.5s" begin="0s" repeatCount="indefinite"/></path>
+<circle r="3" fill="#00ff9c"><animateMotion dur="2.6s" begin="0.66s" repeatCount="indefinite"><mpath href="#oc2"/></animateMotion></circle>
+<circle cx="115" cy="182" r="4" fill="#05070a" stroke="#c792ea" stroke-width="1.5"/>
+<text x="106" y="185" font-size="9" fill="#5b6878" text-anchor="end">ads</text>
+<path id="oc3" d="M 51 139 Q 96 101 160 108" fill="none" stroke="#243140" stroke-width="2.2" stroke-linecap="round"><animate attributeName="d" values="M 51 139 Q 96 101 160 108;M 51 139 Q 93 93 160 108;M 51 139 Q 96 101 160 108" dur="3.75s" begin="0s" repeatCount="indefinite"/></path>
+<circle r="3" fill="#ffb02e"><animateMotion dur="2.6s" begin="0.99s" repeatCount="indefinite"><mpath href="#oc3"/></animateMotion></circle>
+<circle cx="51" cy="139" r="4" fill="#05070a" stroke="#c792ea" stroke-width="1.5"/>
+<text x="42" y="142" font-size="9" fill="#5b6878" text-anchor="end">apps</text>
+<path id="oc4" d="M 51 77 Q 96 115 160 108" fill="none" stroke="#243140" stroke-width="2.2" stroke-linecap="round"><animate attributeName="d" values="M 51 77 Q 96 115 160 108;M 51 77 Q 100 107 160 108;M 51 77 Q 96 115 160 108" dur="4.0s" begin="0s" repeatCount="indefinite"/></path>
+<circle r="3" fill="#c792ea"><animateMotion dur="2.6s" begin="1.32s" repeatCount="indefinite"><mpath href="#oc4"/></animateMotion></circle>
+<circle cx="51" cy="77" r="4" fill="#05070a" stroke="#c792ea" stroke-width="1.5"/>
+<text x="42" y="81" font-size="9" fill="#5b6878" text-anchor="end">files</text>
+<path id="oc5" d="M 115 34 Q 160 62 160 108" fill="none" stroke="#243140" stroke-width="2.2" stroke-linecap="round"><animate attributeName="d" values="M 115 34 Q 160 62 160 108;M 115 34 Q 168 59 160 108;M 115 34 Q 160 62 160 108" dur="4.25s" begin="0s" repeatCount="indefinite"/></path>
+<circle r="3" fill="#00e5ff"><animateMotion dur="2.6s" begin="1.65s" repeatCount="indefinite"><mpath href="#oc5"/></animateMotion></circle>
+<circle cx="115" cy="34" r="4" fill="#05070a" stroke="#c792ea" stroke-width="1.5"/>
+<text x="106" y="38" font-size="9" fill="#5b6878" text-anchor="end">events</text>
+<path id="oc6" d="M 205 34 Q 160 62 160 108" fill="none" stroke="#243140" stroke-width="2.2" stroke-linecap="round"><animate attributeName="d" values="M 205 34 Q 160 62 160 108;M 205 34 Q 169 66 160 108;M 205 34 Q 160 62 160 108" dur="4.5s" begin="0s" repeatCount="indefinite"/></path>
+<circle r="3" fill="#00ff9c"><animateMotion dur="2.6s" begin="1.98s" repeatCount="indefinite"><mpath href="#oc6"/></animateMotion></circle>
+<circle cx="205" cy="34" r="4" fill="#05070a" stroke="#c792ea" stroke-width="1.5"/>
+<text x="214" y="38" font-size="9" fill="#5b6878" text-anchor="start">finance</text>
+<path id="oc7" d="M 269 77 Q 224 115 160 108" fill="none" stroke="#243140" stroke-width="2.2" stroke-linecap="round"><animate attributeName="d" values="M 269 77 Q 224 115 160 108;M 269 77 Q 227 123 160 108;M 269 77 Q 224 115 160 108" dur="4.75s" begin="0s" repeatCount="indefinite"/></path>
+<circle r="3" fill="#ffb02e"><animateMotion dur="2.6s" begin="2.31s" repeatCount="indefinite"><mpath href="#oc7"/></animateMotion></circle>
+<circle cx="269" cy="77" r="4" fill="#05070a" stroke="#c792ea" stroke-width="1.5"/>
+<text x="278" y="81" font-size="9" fill="#5b6878" text-anchor="start">support</text>
+<circle cx="160" cy="108" r="27" fill="#05070a" stroke="#c792ea" stroke-width="2"/>
+<circle cx="160" cy="108" r="27" fill="none" stroke="#c792ea" stroke-width="1.5" opacity="0.5"><animate attributeName="r" values="27;40" dur="2.4s" begin="0s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.5;0" dur="2.4s" begin="0s" repeatCount="indefinite"/></circle>
+<circle cx="151" cy="105" r="3.2" fill="#ffffff"/><circle cx="169" cy="105" r="3.2" fill="#ffffff"/>
+<path d="M 152 117 q 8 6 16 0" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round"/>
+<rect x="344" y="24" width="3" height="12" fill="#c792ea"/><text x="356" y="34" font-size="11" fill="#5b6878" font-weight="700" letter-spacing="2">CLOSED SOURCE · PLATFORM</text>
+<text x="344" y="70" font-size="26" fill="#ffffff" font-weight="700">Octopi</text>
+<text x="344" y="96" font-size="13" fill="#c792ea">AI-powered data and analytics for teams.</text>
+<path d="M 346 120 l 4 4 l 7 -8" fill="none" stroke="#c792ea" stroke-width="1.6"/>
+<text x="366" y="124" font-size="12" fill="#c5d1de">connects your data sources in one place</text>
+<path d="M 346 141 l 4 4 l 7 -8" fill="none" stroke="#c792ea" stroke-width="1.6"/>
+<text x="366" y="145" font-size="12" fill="#c5d1de">analytics without the science project</text>
+<path d="M 346 162 l 4 4 l 7 -8" fill="none" stroke="#c792ea" stroke-width="1.6"/>
+<text x="366" y="166" font-size="12" fill="#c5d1de">ask questions in plain language</text>
+<path d="M 346 183 l 4 4 l 7 -8" fill="none" stroke="#c792ea" stroke-width="1.6"/>
+<text x="366" y="187" font-size="12" fill="#c5d1de">decision support, not just dashboards</text>
+<text x="852" y="34" font-size="11" fill="#5b6878" text-anchor="end">octopi.sg  →</text>
+</g>
+<rect x="1" y="1" width="878" height="212" rx="10" fill="none" stroke="#1c2733"/>
+</svg>

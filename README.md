@@ -1,7 +1,5 @@
-<h1 align="center">Venkatesh Nanjundan</h1>
-
 <p align="center">
-  <b>AI · Data · Analytics</b><br/>
+  <img src="assets/header.svg" width="880" alt="Venkatesh Nanjundan — AI · Data · Analytics" />
 </p>
 
 <p align="center">
@@ -43,6 +41,51 @@ A few recurring themes in my world:
 ---
 
 ## Open Source Projects
+
+### GridTerm
+
+A terminal for macOS that runs many shells side by side in a grid, built for working with several AI coding agents at once.
+
+GridTerm gives every project a tab and every piece of work a pane, and keeps you out of the business of watching them:
+
+- a badge on each pane when an agent is working, done, or needs an answer
+- the whole layout restored when you reopen the app
+- one agent can drive the others: start them, hand out tasks, wait, and collect the results
+- nothing tied to one AI tool: it works with anything that runs in a terminal
+
+<p align="center">
+  <a href="https://github.com/venk-hub/gridterm">
+    <img src="https://img.shields.io/badge/View%20Repo-GridTerm-181717?style=for-the-badge&logo=github" />
+  </a>
+  <a href="https://github.com/venk-hub/gridterm/releases/latest">
+    <img src="https://img.shields.io/badge/Download-macOS-00C27A?style=for-the-badge&logo=apple&logoColor=white" />
+  </a>
+</p>
+
+---
+
+### Odit
+
+An AI agent for website tracking audits.
+
+Point Odit at a website and it works through the audit on its own machine, with nothing sent to a cloud service:
+
+- crawls the site in a real browser
+- captures every network request
+- detects the tracking vendors in use
+- flags consent, privacy and compliance risks
+- writes up the full audit report
+
+<p align="center">
+  <a href="https://github.com/venk-hub/Odit">
+    <img src="https://img.shields.io/badge/View%20Repo-Odit-181717?style=for-the-badge&logo=github" />
+  </a>
+  <a href="https://venk-hub.github.io/Odit/">
+    <img src="https://img.shields.io/badge/Read-Docs-0F172A?style=for-the-badge" />
+  </a>
+</p>
+
+---
 
 ### SuperMark
 
@@ -86,6 +129,19 @@ It brings together:
     <img src="https://img.shields.io/badge/Visit-Octopi.sg-7C3AED?style=for-the-badge" />
   </a>
 </p>
+
+---
+
+### Munin
+
+Munin is a personal AI assistant that runs on my own machine.
+
+It is where I try out ideas about assistants that do things, not only answer:
+
+- voice in and voice out
+- tools for the calendar and the browser
+- small agents it can run on a schedule
+- hard limits on what any single run is allowed to do
 
 ---
 
